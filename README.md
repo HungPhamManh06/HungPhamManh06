@@ -44,18 +44,22 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="project-1-dark.svg">
-    <img src="project-1-light.svg" alt="KindnessMap project" width="100%">
-  </picture>
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="project-2-dark.svg">
-    <img src="project-2-light.svg" alt="More projects" width="100%">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="project-1-dark.svg">
+        <img src="project-1-light.svg" alt="KindnessMap project" width="100%">
+      </picture>
+    </td>
+    <td width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="project-2-dark.svg">
+        <img src="project-2-light.svg" alt="More projects" width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <picture>
